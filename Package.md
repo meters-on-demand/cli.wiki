@@ -48,7 +48,6 @@ mond package -Config Mondtholomew -Author Reisir -PackageVersion v1.3.0 -HeaderI
 ```
 
 # All package options
-
 | Option           | Override            | Description                                                                                                                                                                                 |
 | ---------------- | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | SkinName         | `-Config`           | The name of the #ROOTCONFIG# of your skin. So the name of your folder in Skins.                                                                                                             |
@@ -61,3 +60,4 @@ mond package -Config Mondtholomew -Author Reisir -PackageVersion v1.3.0 -HeaderI
 | MinimumWindows   | `-MinimumWindows`   | The minimum version of Windows required to install your skin. Defaults to "5.1" which is Windows XP.                                                                                        |
 | HeaderImage      | `-HeaderImage`      | The path to your header image. Either a full path or a #SKINSPATH# relative one. So `D:\Images\Header.bmp` or `Mondtholomew\@Resources\Header.bmp`                                          |
 |                  | `-Output`           | Overrides the final filename of the .rmskin package.                                                                                                                                        |
+| Ignore           | `-Ignore`           | A \| separated list of files to not include in the package. Always ignores `.git` and `.gitignore`.                                                                                         |
