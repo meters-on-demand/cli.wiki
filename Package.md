@@ -48,6 +48,7 @@ mond package -Config Mondtholomew -Author Reisir -PackageVersion v1.3.0 -HeaderI
 ```
 
 # All package options
+
 | Option           | Override            | Description                                                                                                                                                                                 |
 | ---------------- | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | SkinName         | `-Config`           | The name of the #ROOTCONFIG# of your skin. So the name of your folder in Skins.                                                                                                             |
@@ -61,3 +62,6 @@ mond package -Config Mondtholomew -Author Reisir -PackageVersion v1.3.0 -HeaderI
 | HeaderImage      | `-HeaderImage`      | The path to your header image. Either a full path or a #SKINSPATH# relative one. So `D:\Images\Header.bmp` or `Mondtholomew\@Resources\Header.bmp`                                          |
 |                  | `-Output`           | Overrides the final filename of the .rmskin package.                                                                                                                                        |
 | Ignore           | `-Ignore`           | A \| separated list of files to not include in the package. Always ignores `.git` and `.gitignore`.                                                                                         |
+|                  | `-OutPath`          | Complete or relative path to save the final output to.                                                                                                                                      |
+|                  | `-OutFile`          | Filename of the .rmskin to be created, saved to OutDirectory.                                                                                                                               |
+|                  | `-OutDirectory`     | Output directory where packaged .rmskins are moved. Defaults to `%USERPROFILE%\Desktop`                                                                                                     |
