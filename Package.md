@@ -31,11 +31,14 @@ Here's an example MonD.inc file for packaging:
 SkinName=Mondtholomew
 Author=Reisir
 Version=v1.3.0
-HeaderImage=Mondtholomew\@Resources\mondtholomew.bmp
+HeaderImage=#@#mondtholomew.bmp
 VariableFiles=Mondtholomew\@Resources\Variables.inc | Mondtholomew\@Resources\Cordinates.inc
 LoadType=Layout
 Load=Mondtholomew
 ```
+
+### ⚠️ Notice ⚠️
+You may use the variable `#@#` (eg. `Mondtholomew\@Resources\mondtholomew.bmp` => `#@#mondtholomew.bmp`) in `HeaderImage` and in `VariableFiles`. You may **NOT** use any other Rainmeter variable. `mond` is a separate tool from Rainmeter and it cannot read your skins variables. Yet.
 
 ## Using command line parameters
 
