@@ -65,4 +65,4 @@ mond package -Config Mondtholomew -Author Reisir -PackageVersion v1.3.0 -HeaderI
 |                  | `-OutFile`          | Filename of the .rmskin to be created, saved to OutDirectory.                                                                                                                               |
 |                  | `-OutDirectory`     | Output directory where packaged .rmskins are moved. Defaults to `%USERPROFILE%\Desktop`                                                                                                     |
 
-![image](https://github.com/meters-on-demand/cli/assets/93496808/7f2ee5a2-b32a-4dd7-b663-5888ddfaddc3)
+[![image](https://github.com/meters-on-demand/cli/assets/93496808/7f2ee5a2-b32a-4dd7-b663-5888ddfaddc3)](https://www.newgrounds.com/art/view/whygena-draws/just-a-taste)
