@@ -52,21 +52,23 @@ mond package -Config Mondtholomew -Author Reisir -PackageVersion v1.3.0 -HeaderI
 
 # All package options
 
-| Option           | Override            | Description                                                                                                                                                                                 |
-| ---------------- | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| SkinName         | `-Config`           | The name of the #ROOTCONFIG# of your skin. So the name of your folder in Skins.                                                                                                             |
-| Author           | `-Author`           | The author displayed in the skin installer dialog.                                                                                                                                          |
-| Version          | `-PackageVersion`   | The version displayed in the skin installer dialog.                                                                                                                                         |
-| LoadType         | `-LoadType`         | What to load after installation, either "Skin" or "Layout". Requires Load to be set to work.                                                                                                |
-| Load             | `-Load`             | The name of the config or layout to load. Requires LoadType to be set to work.                                                                                                              |
+Option is the name in MonD.inc, if applicable. Override is the command line parameter. The listed parameter aliases should be considered unstable until v2.0.0
+
+| Option           | Override            | Description           |
+| ---------------- | ------------------- | ----------------------|
+| SkinName         | `-Skin`, `-Config`  | The #ROOTCONFIG# of your skin.|
+| Author           | `-Author`           | The author displayed in the skin installer dialog.|
+| Version          | `-PackageVersion`   | The version displayed in the skin installer dialog and filename.|
+| LoadType         | `-LoadType`         | What to load after installation, either "Skin" or "Layout". Requires Load to be set to work.|
+| Load             | `-Load`             | The name of the config or layout to load. Requires LoadType to be set to work.|
 | VariableFiles    | `-VariableFiles`    | List of pipe separated variable files, relative to #SKINSPATH# eg. `Mondtholomew\@Resources\Variables.inc`. See [distributing skins](https://docs.rainmeter.net/manual/distributing-skins/) |
-| MinimumRainmeter | `-MinimumRainmeter` | The minimum version of Rainmeter required to install your skin. Defaults to "4.5.17".                                                                                                       |
-| MinimumWindows   | `-MinimumWindows`   | The minimum version of Windows required to install your skin. Defaults to "5.1" which is Windows XP.                                                                                        |
-| HeaderImage      | `-HeaderImage`      | The path to your header image. Either a full path or a #SKINSPATH# relative one. So `D:\Images\Header.bmp` or `Mondtholomew\@Resources\Header.bmp`                                          |
-| Exclude          | `-Exclude`          | A \| or , separated list of files to not include in the package. Always ignores `.git` and `.gitignore`.                                                                                    |
-|                  | `-OutPath`          | Complete or relative path to save the final output to.                                                                                                                                      |
-|                  | `-OutFile`          | Filename of the .rmskin to be created, saved to OutDirectory.                                                                                                                               |
-|                  | `-OutDirectory`     | Output directory where packaged .rmskins are moved. Defaults to `%USERPROFILE%\Desktop`                                                                                                     |
+| MinimumRainmeter | `-MinimumRainmeter` | The minimum version of Rainmeter required to install your skin. Defaults to "4.5.17".|
+| MinimumWindows   | `-MinimumWindows`   | The minimum version of Windows required to install your skin. Defaults to "5.1" which is Windows XP.|
+| HeaderImage      | `-HeaderImage`      | The path to your header image. Either a full path or a #SKINSPATH# relative one. So `D:\Images\Header.bmp` or `Mondtholomew\@Resources\Header.bmp. See [distributing skins](https://docs.rainmeter.net/manual/distributing-skins/) for specifications (400x60 .bmp) |
+| Exclude          | `-Exclude`          | A pipe `\|` or comma `,` separated list of files to not include in the package. `.git`, `.gitignore` and other hidden files are always excluded. |
+|                  | `-OutPath`, `-o`   | Complete or relative path to save the final output to. |
+|                  | `-OutFile`, `-name` | Filename of the .rmskin to be created, saved to OutDirectory. |
+|                  | `-OutDirectory`, `-d` | Output directory where packaged .rmskins are moved. Defaults to `%USERPROFILE%\Desktop` |
 
 # Disclaimer:
 
